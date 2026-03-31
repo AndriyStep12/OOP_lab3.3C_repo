@@ -45,7 +45,7 @@ void CharLine::Read() {
 
 void CharLine::Display() const {
     if (s) cout << s << endl;
-    else cout << "[Порожній рядок]" << endl;
+    else cout << "[Порожнiй рядок]" << endl;
 }
 
 string CharLine::toString() const {

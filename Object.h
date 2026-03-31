@@ -8,7 +8,7 @@ public:
     Object();
     Object(const Object& other);
 
-    virtual ~Object();
+    ~Object();
 
     static int getCount();
 };
